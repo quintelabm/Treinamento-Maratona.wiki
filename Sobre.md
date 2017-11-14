@@ -9,3 +9,7 @@ O treinamento ocorre em encontros semanais para discussão de soluções e leitu
 
 ## Seleção
 O processo de seleção é contínuo basta enviar e-mail para: barbaraquintela at cesjf.br 
+
+## Horário Presencial
+Segundas-feiras de 17h30 às 18h30
+CES/JF Campus Academia

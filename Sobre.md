@@ -8,7 +8,7 @@ A Maratona de Programação é um evento anual promovido pela Sociedade Brasilei
 O treinamento ocorre em encontros semanais para discussão de soluções e leitura de material conforme necessidade de capacitação do grupo. E também on-line através da lista de e-mails para envio de atividades semanais.
 
 ## Seleção
-O processo de seleção é contínuo basta enviar e-mail para: barbaraquintela at cesjf.br 
+O processo de seleção é contínuo basta enviar e-mail para: **barbaraquintela at cesjf.br **
 
 ## Horário Presencial
 Segundas-feiras de 17h30 às 18h30

@@ -1,4 +1,4 @@
-# Sobre o Projeto 
+# Sobre o Projeto de Extensão
 O projeto de Extensão: **Treinamento para Maratonas de Programação** iniciou em Maio de 2017 com a participação de 10 alunos voluntários interessados em melhorar suas habilidades de programação. O principal objetivo é preparar equipes para representar o CES/JF nas maratonas de programação da Sociedade Brasileira de Computação.
 
 ## Sobre a Maratona de Programação da SBC 
